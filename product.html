@@ -264,6 +264,15 @@
       if (isDark) icon.className = 'fa-solid fa-sun text-base';
       else icon.className = 'fa-solid fa-moon text-base';
     }
+    function initTheme() {
+      const saved = localStorage.getItem('busywud_theme');
+      if (saved === 'dark') {
+        document.documentElement.classList.add('dark');
+        updateThemeIcon(true);
+      } else {
+        updateThemeIcon(false);
+      }
+    }
     function toggleCartDrawer(show) {
       document.getElementById('cartDrawer').classList.toggle('translate-x-full', !show);
       if (show) updateCartDisplay();
@@ -596,6 +605,7 @@
       refreshAuthState();
       handleOAuthCallback();
     });
+    window.addEventListener('pageshow', refreshAuthState);
   </script>
 </body>
 </html>
