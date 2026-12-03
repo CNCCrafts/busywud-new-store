@@ -577,7 +577,18 @@
       const productId = params.get('id');
       console.log('Product ID from URL:', productId);
       if (productId) {
-        loadProduct(productId);
+        loadProduct(productId).then(() => {
+          // If buy=1 param, auto-open checkout after product loads
+          if (params.get('buy') === '1') {
+            setTimeout(() => {
+              if (currentUser) {
+                triggerCheckout();
+              } else {
+                openAuthModal('signin');
+              }
+            }, 500);
+          }
+        });
       } else {
         alert('No product ID found in URL. Redirecting to home.');
         window.location.href = '/';

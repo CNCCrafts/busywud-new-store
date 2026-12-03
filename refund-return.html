@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Busywud | Refund & Return Policy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪵</text></svg>">
+  <link rel="icon" type="image/png" href="https://placehold.co/32x32/FFC800/111111?text=B" sizes="32x32">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              yellow: '#FFC800',
+              yellowLight: '#FFFBEA',
+              yellowHover: '#E5B400',
+              black: '#111111',
+              cardDark: '#1A1A1A',
+              grayBg: '#F8F9FA'
+            }
+          },
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+    }
+    .dark .glass-nav {
+      background: rgba(17, 17, 17, 0.85);
+    }
+  </style>
+</head>
+<body class="bg-brand-grayBg dark:bg-brand-black text-brand-black dark:text-gray-100 flex flex-col min-h-screen transition-colors">
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 glass-nav bg-white/90 dark:bg-brand-black/90 border-b border-gray-100 dark:border-zinc-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2">
+        <img src="https://placehold.co/120x40/FFC800/111111?text=Busywud" alt="Busywud" class="h-8 sm:h-9 w-auto dark:hidden">
+        <img src="https://placehold.co/120x40/111111/FFC800?text=Busywud" alt="Busywud" class="h-8 sm:h-9 w-auto hidden dark:block">
+        <span class="text-xl font-extrabold font-display tracking-tight">Busywud</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6">
+        <a href="/#productSection" class="text-sm font-semibold hover:text-brand-yellow transition-colors">Products</a>
+        <a href="/#categorySection" class="text-sm font-semibold hover:text-brand-yellow transition-colors">Categories</a>
+        <a href="/#contactSection" class="text-sm font-semibold hover:text-brand-yellow transition-colors">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <button onclick="toggleDarkMode()" class="p-2.5 rounded-2xl bg-gray-100 dark:bg-zinc-800 text-brand-black dark:text-brand-yellow hover:scale-105 transition-all" title="Toggle theme">
+          <i id="themeIcon" class="fa-solid fa-moon text-base"></i>
+        </button>
+        <a href="/" class="bg-brand-black dark:bg-brand-yellow text-white dark:text-brand-black text-xs font-semibold px-4 py-2 rounded-xl transition">
+          <i class="fa-solid fa-arrow-left mr-1"></i> Back to Store
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== POLICY CONTENT ==================== -->
+  <main class="flex-grow">
+    <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="text-center mb-10">
+        <span class="inline-flex items-center gap-2 bg-brand-yellow text-brand-black font-display font-bold text-xs uppercase px-4 py-1.5 rounded-full shadow-sm mb-3">
+          <i class="fa-solid fa-shield-heart"></i> Customer Protection
+        </span>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">Refund & Return Policy</h1>
+        <p class="text-sm text-gray-500 dark:text-gray-400">Last updated: December 2026</p>
+      </div>
+
+      <div class="bg-white dark:bg-brand-cardDark border-2 border-brand-yellow/30 rounded-2xl p-6 sm:p-8 shadow-sm space-y-8">
+
+        <!-- Section 1 -->
+        <div>
+          <h2 class="text-xl font-extrabold mb-3 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-brand-yellow/20 flex items-center justify-center text-brand-yellow text-sm">1</span>
+            Return Eligibility
+          </h2>
+          <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+            We want you to love your Busywud products. If you're not completely satisfied, you may return eligible items within <strong class="text-brand-black dark:text-white">7 days</strong> of delivery for a refund or exchange.
+          </p>
+          <ul class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-500 mt-0.5"></i> Item must be unused, in original packaging with all tags intact.</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-500 mt-0.5"></i> Proof of purchase (order ID or receipt) is required.</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-500 mt-0.5"></i> Return shipping is the customer's responsibility unless the item is defective.</li>
+          </ul>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="border-t border-gray-200 dark:border-zinc-700 pt-8">
+          <h2 class="text-xl font-extrabold mb-3 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-brand-yellow/20 flex items-center justify-center text-brand-yellow text-sm">2</span>
+            Non-Returnable Items
+          </h2>
+          <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+            Certain items are not eligible for return due to hygiene and safety reasons:
+          </p>
+          <ul class="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-red-500 mt-0.5"></i> Used or damaged products (unless defective on arrival)</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-red-500 mt-0.5"></i> Custom or personalized items</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-red-500 mt-0.5"></i> Items marked as "Final Sale" or "Clearance"</li>
+            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-red-500 mt-0.5"></i> Products returned without original packaging</li>
+          </ul>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="border-t border-gray-200 dark:border-zinc-700 pt-8">
+          <h2 class="text-xl font-extrabold mb-3 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-brand-yellow/20 flex items-center justify-center text-brand-yellow text-sm">3</span>
+            Refund Process
+          </h2>
+          <div class="space-y-4 text-sm text-gray-600 dark:text-gray-400">
+            <div class="flex gap-3">
+              <span class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-yellow text-brand-black text-xs font-bold flex items-center justify-center">1</span>
+              <p><strong class="text-brand-black dark:text-white">Request Return:</strong> Email us at <a href="mailto:orders@busywud.com" class="text-brand-yellow hover:underline">orders@busywud.com</a> with your order ID and reason for return.</p>
+            </div>
+            <div class="flex gap-3">
+              <span class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-yellow text-brand-black text-xs font-bold flex items-center justify-center">2</span>
+              <p><strong class="text-brand-black dark:text-white">Approval:</strong> Our team will review your request and send return instructions within 2-3 business days.</p>
+            </div>
+            <div class="flex gap-3">
+              <span class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-yellow text-brand-black text-xs font-bold flex items-center justify-center">3</span>
+              <p><strong class="text-brand-black dark:text-white">Ship Back:</strong> Pack the item securely and ship to the address provided. We recommend using a trackable service.</p>
+            </div>
+            <div class="flex gap-3">
+              <span class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-yellow text-brand-black text-xs font-bold flex items-center justify-center">4</span>
+              <p><strong class="text-brand-black dark:text-white">Refund:</strong> Once received and inspected, refunds are processed within 5-7 business days to the original payment method.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="border-t border-gray-200 dark:border-zinc-700 pt-8">
+          <h2 class="text-xl font-extrabold mb-3 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-brand-yellow/20 flex items-center justify-center text-brand-yellow text-sm">4</span>
+            Damaged or Defective Items
+          </h2>
+          <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+            If your item arrives damaged or defective, please contact us within <strong class="text-brand-black dark:text-white">48 hours</strong> of delivery with photos of the damage. We will arrange a free replacement or full refund at no cost to you.
+          </p>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="border-t border-gray-200 dark:border-zinc-700 pt-8">
+          <h2 class="text-xl font-extrabold mb-3 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-brand-yellow/20 flex items-center justify-center text-brand-yellow text-sm">5</span>
+            Cancellations
+          </h2>
+          <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+            Orders can be cancelled before shipment at no charge. Once shipped, the standard return policy applies. To cancel, email us immediately at <a href="mailto:orders@busywud.com" class="text-brand-yellow hover:underline">orders@busywud.com</a>.
+          </p>
+        </div>
+
+        <!-- Section 6 -->
+        <div class="border-t border-gray-200 dark:border-zinc-700 pt-8">
+          <h2 class="text-xl font-extrabold mb-3 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-lg bg-brand-yellow/20 flex items-center justify-center text-brand-yellow text-sm">6</span>
+            Contact Us
+          </h2>
+          <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+            Have questions about our return policy? We're here to help:
+          </p>
+          <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-4 bg-brand-grayBg dark:bg-zinc-800 rounded-xl">
+              <i class="fa-solid fa-envelope text-brand-yellow mb-2"></i>
+              <p class="text-xs font-bold">Email</p>
+              <a href="mailto:orders@busywud.com" class="text-sm text-brand-yellow hover:underline">orders@busywud.com</a>
+            </div>
+            <div class="p-4 bg-brand-grayBg dark:bg-zinc-800 rounded-xl">
+              <i class="fa-solid fa-clock text-brand-yellow mb-2"></i>
+              <p class="text-xs font-bold">Response Time</p>
+              <p class="text-sm">Within 4 business hours</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer nav -->
+      <div class="mt-8 flex flex-wrap justify-center gap-4 text-xs text-gray-500">
+        <a href="/" class="hover:text-brand-yellow transition">Home</a>
+        <span>·</span>
+        <a href="/#productSection" class="hover:text-brand-yellow transition">Products</a>
+        <span>·</span>
+        <a href="/#contactSection" class="hover:text-brand-yellow transition">Contact</a>
+        <span>·</span>
+        <a href="/refund-return.html" class="hover:text-brand-yellow transition">Refund & Return Policy</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-brand-black text-white mt-auto py-8 border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p class="font-display text-lg text-brand-yellow mb-1">Busywud</p>
+      <p class="text-xs text-gray-400">Little Hands, Big Discoveries</p>
+      <p class="text-xs text-grey-400">© 2024 Busywud. All rights reserved.</p>
+    </div>
+    <div class="site-footer_credit text-center text-xs text-gray-500 mt-2">
+      "Design & Developed by"
+      <a href="https://pulseonsolutions.in" target="_blank" class="text-brand-yellow hover:underline">Pulseon Solutions</a>
+    </div>
+  </footer>
+
+  <script>
+    function toggleDarkMode() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('busywud_theme', isDark ? 'dark' : 'light');
+      updateThemeIcon(isDark);
+    }
+    function updateThemeIcon(isDark) {
+      const icon = document.getElementById('themeIcon');
+      if (isDark) icon.className = 'fa-solid fa-sun text-base';
+      else icon.className = 'fa-solid fa-moon text-base';
+    }
+    function initTheme() {
+      const saved = localStorage.getItem('busywud_theme');
+      if (saved === 'dark') {
+        document.documentElement.classList.add('dark');
+        updateThemeIcon(true);
+      } else {
+        updateThemeIcon(false);
+      }
+    }
+    window.addEventListener('DOMContentLoaded', initTheme);
+  </script>
+</body>
+</html>

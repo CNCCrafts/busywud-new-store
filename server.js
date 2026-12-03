@@ -72,6 +72,15 @@ app.get('/category/:slug', (req, res) => {
   res.sendFile(path.join(__dirname, 'category.html'));
 });
 
+// Refund & Return Policy page
+app.get('/refund-return', (req, res) => {
+  res.sendFile(path.join(__dirname, 'refund-return.html'));
+});
+
+app.get('/refund-return.html', (req, res) => {
+  res.sendFile(path.join(__dirname, 'refund-return.html'));
+});
+
 let razorpay = null;
 function getRazorpay() {
   if (!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET) {
