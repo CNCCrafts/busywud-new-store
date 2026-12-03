@@ -65,7 +65,14 @@
     .scrollbar-hide::-webkit-scrollbar {
       display: none;
     }
-  </style>
+    .site-footer_credit {
+  width: 100%;
+  display: block;
+  text-align: center;
+  margin-top: 8px;
+  font-size: 14px;
+}
+</style>
 </head>
 <body class="bg-brand-grayBg dark:bg-brand-black text-brand-black dark:text-gray-100 flex flex-col min-h-screen selection:bg-brand-yellow selection:text-black transition-colors duration-300">
 
@@ -662,26 +669,19 @@
   </div>
 
   <!-- FOOTER -->
-.site-footer_credit {
-  width: 100%;
-  display: block;
-  text-align: center;
-  margin-top: 8px;
-  font-size: 14px;
-}
-    <div class="max-w-7xl mx-auto px-4 text-center">
-      <p class="font-display text-lg text-brand-yellow mb-1">Busywud</p>
-      <p class="text-xs text-gray-400">Little Hands, Big Discoveries</p>
-      <p class="text-xs text-grey-400">© 2026 Busywud. All rights reserved.</p>
-    </div>
+<footer>
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <p class="font-display text-lg text-brand-yellow mb-1">Busywud</p>
+    <p class="text-xs text-gray-400">Little Hands, Big Discoveries</p>
+    <p class="text-xs text-gray-400">© 2026 Busywud. All rights reserved.</p>
 
-   <div className="site-footer_credit">
-      Design & Developed by{" "}
+    <div class="site-footer_credit">
+      Design &amp; Developed by
       <a
         href="https://pulseonsolutions.in"
         target="_blank"
         rel="noopener noreferrer"
-        className="text-brand-yellow hover:underline"
+        class="text-brand-yellow hover:underline"
       >
         Pulseon Solutions
       </a>
